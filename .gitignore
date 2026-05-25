@@ -1,0 +1,16 @@
+# Virtual environment (local python copy)
+.venv/
+
+# Python caching (Generated automatically when running scripts)
+__pycache__/
+.pytest_cache/
+
+# Test execution artifacts & local reports
+test-results/
+report.html
+debug.png
+
+# PyCharm specific settings (Optional, keeps repo clean)
+.idea/
+
+credentials.json
