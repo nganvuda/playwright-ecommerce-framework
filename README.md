@@ -35,8 +35,8 @@ This framework is designed to reduce manual regression efforts and accelerate re
 
 **1. Clone the repository:**
 ```
-git clone [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
-cd PyTest
+git clone https://github.com/nganvuda/playwright-ecommerce-framework.git
+cd playwright-ecommerce-framework
 ````
 **2. Activate virtual environment:**
 ```
